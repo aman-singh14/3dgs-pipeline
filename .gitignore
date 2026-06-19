@@ -1,0 +1,6 @@
+*.pt
+*.ply
+__pycache__/
+*.pyc
+data/
+*.mp4
